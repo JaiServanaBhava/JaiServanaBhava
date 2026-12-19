@@ -55,20 +55,17 @@
 <div align="center">
 <img src="https://raw.githubusercontent.com/JaiServanaBhava/JaiServanaBhava/main/svg/header-stats.svg" alt="GitHub stats" width="100%"/>
 
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=JaiServanaBhava&show_icons=true&bg_color=030806&title_color=00ff41&text_color=c9d1d9&icon_color=00e5ff&border_color=00ff41&ring_color=00ff41&border_radius=14&count_private=true&include_all_commits=true" alt="GitHub stats" />
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=JaiServanaBhava&layout=compact&bg_color=030806&title_color=00ff41&text_color=c9d1d9&border_color=00ff41&border_radius=14&langs_count=10" alt="Top languages" />
+
+
 
 <img src="https://streak-stats.demolab.com/?user=JaiServanaBhava&background=030806&stroke=00ff41&ring=00ff41&fire=00e5ff&currStreakLabel=00ff41&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=00ff41&dates=8b949e&border=00ff41&border_radius=14" alt="Streak stats" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JaiServanaBhava&bg_color=030806&color=00ff41&line=00e5ff&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity graph" />
+
 </div>
 <br/>
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/JaiServanaBhava/JaiServanaBhava/main/svg/header-city.svg" alt="Contribution city" width="100%"/>
-<img src="https://raw.githubusercontent.com/JaiServanaBhava/JaiServanaBhava/main/profile-3d-contrib/profile-night-green.svg" alt="3D contribution city" width="100%"/>
-
-<img src="https://raw.githubusercontent.com/JaiServanaBhava/JaiServanaBhava/main/svg/header-snake.svg" alt="Contribution snake" width="100%"/>
 <img src="https://raw.githubusercontent.com/JaiServanaBhava/JaiServanaBhava/output/github-snake-dark.svg" alt="Contribution snake" width="100%"/>
 </div>
 <br/>
